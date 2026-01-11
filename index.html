@@ -1,0 +1,32 @@
+
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+       <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    
+      <h1>Danh sách động vật</h1>
+    <div class="flower-container" id="flowerList"></div>
+
+
+    <!-- <h2>thư viện ảnh</h2>
+    <div class="gallery" id="gallery"></div> -->
+    
+<div id="foter"></div>
+    <script>
+        fetch("footer.html")
+        .then(dulieu=>dulieu.text())
+        .then(thongtin =>{
+        document.getElementById("foter").innerHTML=thongtin;
+        })
+    </script>
+
+    
+    
+    <script src="main.js"></script>
+</body>
+</html>

@@ -1,0 +1,41 @@
+body {
+    font-family: Arial, sans-serif;
+    text-align: center;
+    background-color: #f8f8f8;
+}
+h1 {
+    color: rgb(255, 0, 0);
+}
+.flower-container {
+    display: flex;            
+    justify-content: center;  
+    gap: 20px;                
+    margin-top: 50px;
+    max-width: 200%;        
+    padding: 10px;
+    overflow-x: auto;         
+    white-space: nowrap;      
+}
+.div1 {
+    background: linear-gradient(blue,green,yellow);
+    padding: 10px;
+    border-radius: 10px;
+    box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+    width: 200px;
+    flex: 0 0 auto;           
+    text-align: justify;
+    display: inline-block;    
+}
+.div1 img {
+    width: 100%;
+    height: 250px;
+    object-fit: cover;
+    border-radius: 5px;
+}
+.abc {
+    margin-top: 10px;
+    font-size: 18px;
+    font-weight: bold;
+    color: rgb(0, 174, 255);
+}
+
